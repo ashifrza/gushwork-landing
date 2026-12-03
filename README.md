@@ -56,7 +56,7 @@ gushwork-landing/
 ├── index.html      # Semantic HTML5 markup
 ├── styles.css      # All styling — CSS variables, layout, animations
 ├── script.js       # Vanilla JS — carousel, header, reveal, counters
-└── README.md       # You are here
+└── README.md       # You are here.
 ```
 
 ---
