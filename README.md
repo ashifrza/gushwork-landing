@@ -1,4 +1,5 @@
 # Gushwork — Creative Agency Landing Page
+This Project build for Assessment 
 
 A fully responsive creative agency landing page built with **vanilla HTML, CSS, and JavaScript** — no frameworks, no libraries, no dependencies.
 
@@ -8,7 +9,6 @@ A fully responsive creative agency landing page built with **vanilla HTML, CSS, 
 ![Responsive](https://img.shields.io/badge/Responsive-✓-brightgreen?style=flat)
 
 ---
-
 ## 🔗 Live Demo
 
 **[https://gushwork-landing.vercel.app](https://gushwork-landing.vercel.app)**
